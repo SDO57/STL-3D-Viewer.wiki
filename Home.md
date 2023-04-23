@@ -1,4 +1,8 @@
 Welcome to the STL-3D-Viewer wiki!
+
+![image](https://user-images.githubusercontent.com/121829319/233865814-6b909051-67b0-45b3-9b06-991392d8bb11.png)
+
+
 ![WebApplicationMVC-Google-Chrome-2023-04-20-23-52-41](https://user-images.githubusercontent.com/121829319/233495752-473a8ae1-ab27-4e96-a0ce-640a1f0fe406.gif)
 
 
