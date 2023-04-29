@@ -3,7 +3,9 @@ Welcome to the STL-3D-Viewer.
 It's a sandbox able to read, store, manage and view STL 3D Files (CAD Format Used for 3D Printing)
 
 This is my personnal SandBox for Testing several Front technologies like Razor, Blazor, Angular, BabylonJs, and more ...
+
 It is based on .NET, AspNet Core MVC, EF Core, and SQLlite for code behind, API and Batch
+
 
 ![WebApplicationMVC-Google-Chrome-2023-04-29-08-38-31](https://user-images.githubusercontent.com/121829319/235287977-9bebf6e5-a02d-41b2-8563-26b15766e4da.gif)
 
