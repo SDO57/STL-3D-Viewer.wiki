@@ -1,4 +1,6 @@
-Welcome to the STL-3D-Viewer wiki!
+Welcome to the STL-3D-Viewer.
+
+This is my personnal SandBox for Testing several technologies like .NET, AspNet Core MVC, EF Core, Razor, Blazor, Angular, BabylonJs, and more ...
 
 ![WebApplicationMVC-Google-Chrome-2023-04-29-08-38-31](https://user-images.githubusercontent.com/121829319/235287977-9bebf6e5-a02d-41b2-8563-26b15766e4da.gif)
 
