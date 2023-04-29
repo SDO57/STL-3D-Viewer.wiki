@@ -7,7 +7,7 @@ Welcome to the STL-3D-Viewer wiki!
 ![Capture](https://user-images.githubusercontent.com/121829319/234860325-f947525a-a4d5-46ef-81d4-694934ca6490.JPG)
 ![F15 2](https://user-images.githubusercontent.com/121829319/234860349-f2becbd8-96c5-4dfd-89ce-9ab15944ea46.JPG)
 
-![gear](https://user-images.githubusercontent.com/121829319/235288010-0bf24eaf-58e0-471e-adb3-8b9ebbb777d6.JPG)
+
 
 
 
