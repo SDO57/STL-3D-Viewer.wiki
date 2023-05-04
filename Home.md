@@ -6,6 +6,8 @@ This is my personnal SandBox for Testing several Front technologies like Razor, 
 
 It is based on .NET, AspNet Core MVC, EF Core, and SQLlite for code behind, API and Batch
 
+![Vidéo-sans-titre-‐-Réalisée-avec-Clipchamp-_1_](https://user-images.githubusercontent.com/121829319/236319178-99a58436-155b-48f5-ab51-08c142e8eccd.gif)
+
 
 ![WebApplicationMVC-Google-Chrome-2023-04-29-08-38-31](https://user-images.githubusercontent.com/121829319/235287977-9bebf6e5-a02d-41b2-8563-26b15766e4da.gif)
 
