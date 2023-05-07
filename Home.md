@@ -16,14 +16,11 @@ Possible use cases ##
 
 ![image](https://user-images.githubusercontent.com/121829319/236341709-7fa8199f-d195-4c67-a182-13219dd31b84.png)
 
-ex : earth different Eon simulation
+ex : earth different Eon's  simulation
 
 ![image](https://user-images.githubusercontent.com/121829319/236694209-3626a2e2-8992-4799-aab2-39e620fb8af5.png)
 ![image](https://user-images.githubusercontent.com/121829319/236694301-0220be1c-bf08-4a93-a9a7-af57da94dd88.png)
 ![image](https://user-images.githubusercontent.com/121829319/236694421-20ee814c-cc5f-4b72-a3ad-d229e001b7a8.png)
-
-
-![image](https://user-images.githubusercontent.com/121829319/236693755-1312000d-2c35-409e-9df2-c8e7847ebca2.png)
 
 ## ex : mega fire simulation
 
