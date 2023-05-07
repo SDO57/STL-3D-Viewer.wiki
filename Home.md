@@ -16,7 +16,7 @@ Possible use cases ##
 
 ![image](https://user-images.githubusercontent.com/121829319/236341709-7fa8199f-d195-4c67-a182-13219dd31b84.png)
 
-## ex : Normals viewing on F15 digital twin
+## ex : Normals viewing on F15 digital twin (numerical simulation will not be implemented in this project ;))
 ![Capture](https://user-images.githubusercontent.com/121829319/234860325-f947525a-a4d5-46ef-81d4-694934ca6490.JPG)
 ![F15 2](https://user-images.githubusercontent.com/121829319/234860349-f2becbd8-96c5-4dfd-89ce-9ab15944ea46.JPG)
 
