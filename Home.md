@@ -29,12 +29,12 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 
 ![WebApplicationMVC-Google-Chrome-2023-04-29-08-38-31](https://user-images.githubusercontent.com/121829319/235287977-9bebf6e5-a02d-41b2-8563-26b15766e4da.gif)
 
-## ## ex : more : dragon (STL model for 3D printing)
+## ex : more : dragon (STL model for 3D printing)
 
 ![image](https://user-images.githubusercontent.com/121829319/236321119-5aa289dd-2303-4b27-8795-7522e71da2da.png)
 
 
-## ## ex : and more
+## ex : and more
 
 
 ![image](https://user-images.githubusercontent.com/121829319/236316762-f4fe6f1f-1bbe-46d7-963f-331e354fe322.png)
