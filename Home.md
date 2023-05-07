@@ -2,7 +2,7 @@
 
 
 
-This is my personnal SandBox for Testing several Front technologies like Razor, Blazor, Angular, BabylonJs, and more ...
+This is a SandBox for Testing several Front technologies like 3D viewing with BabylonJs, Razor, Blazor, Angular, React and more ...
 
 It is based on .NET, AspNet Core MVC, EF Core, and SQLlite for code behind, API and Batch
 
