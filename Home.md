@@ -1,6 +1,6 @@
 # Welcome to the STL-3D-Viewer.
 
-* **Code behind and BAck (API and Batch), based on .NET, AspNet Core MVC, Entity Framework Core, and SQLlite, API and Batch**
+* **Code behind and Back (API and Batch), based on .NET, AspNet Core MVC, Entity Framework Core, and SQLlite, API and Batch**
 * **Front based on BabylonJs, Razor, (next Blazor, Angular, React, and more)**
 
 At the beginning of the project, It's just a sandbox able to read, store, manage and view STL 3D Files (CAD Format Used for 3D Printing)
