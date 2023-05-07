@@ -9,7 +9,6 @@ At the beginning of the project, It's just a sandbox able to read, store, manage
 
 there are many uses cases for 3D viewing : VR, immersive communication, visualization of spatial data, numerical simulation for engineering, serious games, ...
 
-Possible use cases ## 
 
 ## ex : Ocean simulation
 
