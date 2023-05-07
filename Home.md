@@ -1,10 +1,7 @@
 # Welcome to the STL-3D-Viewer.
 
-
-
-This is a SandBox for Testing several Front technologies like 3D viewing with BabylonJs, Razor, Blazor, Angular, React and more ...
-
-It is based on .NET, AspNet Core MVC, EF Core, and SQLlite for code behind, API and Batch
+**Code behind and BAck (API and Batch), based on .NET, AspNet Core MVC, Entity Framework Core, and SQLlite, API and Batch**
+**Front based on BabylonJs, Razor, (in project Blazor, Angular, React, ...)**
 
 At the beginning of the project, It's just a sandbox able to read, store, manage and view STL 3D Files (CAD Format Used for 3D Printing)
 
