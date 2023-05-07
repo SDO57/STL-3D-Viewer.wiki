@@ -1,6 +1,6 @@
 # Welcome to the STL-3D-Viewer.
 
-Technologies## 
+## Technologie
 * **Code behind and Back (API and Batch), based on .NET, AspNet Core MVC, Entity Framework Core, and SQLlite, API and Batch**
 * **Front based on BabylonJs, Razor, (next Blazor, Angular, React, and more)**
 
