@@ -16,11 +16,6 @@ Possible use cases ##
 
 ![image](https://user-images.githubusercontent.com/121829319/236341709-7fa8199f-d195-4c67-a182-13219dd31b84.png)
 
-ex : earth topography 
-
-![image](https://user-images.githubusercontent.com/121829319/236694064-93e10a9a-e027-4e66-ac33-3a115285a455.png)
-
-
 ex : earth different Eon simulation
 
 ![image](https://user-images.githubusercontent.com/121829319/236694209-3626a2e2-8992-4799-aab2-39e620fb8af5.png)
@@ -33,6 +28,11 @@ ex : earth different Eon simulation
 ## ex : mega fire simulation
 
 ![image](https://user-images.githubusercontent.com/121829319/236693910-30e37a7d-24fe-4b1e-bdde-aecb3de88ad2.png)
+
+ex : earth topography 
+
+![image](https://user-images.githubusercontent.com/121829319/236694064-93e10a9a-e027-4e66-ac33-3a115285a455.png)
+
 
 ## ex : Normals viewing on F15 digital twin ready for numerical mechanical simulation
 ![Capture](https://user-images.githubusercontent.com/121829319/234860325-f947525a-a4d5-46ef-81d4-694934ca6490.JPG)
