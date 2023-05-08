@@ -2,7 +2,7 @@
 
 ## Technologie
 
-* **Front based on BabylonJs, Bootstrap, Razor, (next Blazor, Angular, React, and more)**
+* **Front based on BabylonJs, Bootstrap, Razor (see my other projects for other technologies) **
 * **Code behind and Back (API and Batch), based on .NET, AspNet Core MVC, Entity Framework Core, and SQLlite, API and Batch**
 
 At the beginning of the project, It's just a sandbox able to read, store, manage and view STL 3D Files (CAD Format Used for 3D Printing)
