@@ -15,11 +15,9 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 
 ![Vidéo-sans-titre-‐-Réalisée-avec-Clipchamp-_1_](https://user-images.githubusercontent.com/121829319/236319178-99a58436-155b-48f5-ab51-08c142e8eccd.gif)
 
-![image](https://user-images.githubusercontent.com/121829319/236341709-7fa8199f-d195-4c67-a182-13219dd31b84.png)
 
-## ex : Atmosphere simulation
 
-![image](https://user-images.githubusercontent.com/121829319/236703623-84df99a0-19a4-4d15-bcef-1401499dcd81.png)
+
 
 ## ex : Normals viewing on F15 digital twin ready for numerical mechanical simulation
 ![Capture](https://user-images.githubusercontent.com/121829319/234860325-f947525a-a4d5-46ef-81d4-694934ca6490.JPG)
@@ -53,7 +51,9 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 ![image](https://user-images.githubusercontent.com/121829319/236694064-93e10a9a-e027-4e66-ac33-3a115285a455.png)
 
 
+## ex : Atmosphere simulation
 
+![image](https://user-images.githubusercontent.com/121829319/236703623-84df99a0-19a4-4d15-bcef-1401499dcd81.png)
 
 ## ex : and more
 
