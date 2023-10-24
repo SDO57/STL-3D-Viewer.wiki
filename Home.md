@@ -24,10 +24,6 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 ![Capture](https://user-images.githubusercontent.com/121829319/234860325-f947525a-a4d5-46ef-81d4-694934ca6490.JPG)
 ![F15 2](https://user-images.githubusercontent.com/121829319/234860349-f2becbd8-96c5-4dfd-89ce-9ab15944ea46.JPG)
 
-## ex : Mechanical gear designing for 3D printing
-
-![gear](https://user-images.githubusercontent.com/121829319/235288010-0bf24eaf-58e0-471e-adb3-8b9ebbb777d6.JPG)
-
 ## ex : more : dragon (STL model for 3D printing)
 
 ![image](https://user-images.githubusercontent.com/121829319/236321119-5aa289dd-2303-4b27-8795-7522e71da2da.png)
