@@ -10,6 +10,9 @@ At the beginning of the project, It's just a sandbox able to read, store, manage
 
 there are many uses cases for 3D viewing : VR, immersive communication, visualization of spatial data, numerical simulation for engineering, serious games, ...
 
+## ex : body for scale model, ...
+
+![WebApplicationMVC-Google-Chrome-2023-04-29-08-38-31](https://user-images.githubusercontent.com/121829319/235287977-9bebf6e5-a02d-41b2-8563-26b15766e4da.gif)
 
 ## ex : Ocean simulation
 
@@ -28,12 +31,6 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 ## ex : Mechanical gear designing for 3D printing
 
 ![gear](https://user-images.githubusercontent.com/121829319/235288010-0bf24eaf-58e0-471e-adb3-8b9ebbb777d6.JPG)
-
-
-## ex : body for scale model, ...
-
-![WebApplicationMVC-Google-Chrome-2023-04-29-08-38-31](https://user-images.githubusercontent.com/121829319/235287977-9bebf6e5-a02d-41b2-8563-26b15766e4da.gif)
-
 
 
 ## ex : earth different Eon's  simulation
