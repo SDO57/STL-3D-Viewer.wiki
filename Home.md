@@ -38,6 +38,10 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 
 ![image](https://user-images.githubusercontent.com/121829319/236321119-5aa289dd-2303-4b27-8795-7522e71da2da.png)
 
+## ex : Ocean simulation
+
+![Vidéo-sans-titre-‐-Réalisée-avec-Clipchamp-_1_](https://user-images.githubusercontent.com/121829319/236319178-99a58436-155b-48f5-ab51-08c142e8eccd.gif)
+
 
 ## ex : earth different Eon's  simulation
 
