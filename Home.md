@@ -14,16 +14,10 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 
 ![WebApplicationMVC-Google-Chrome-2023-04-29-08-38-31](https://user-images.githubusercontent.com/121829319/235287977-9bebf6e5-a02d-41b2-8563-26b15766e4da.gif)
 
-## ex : Ocean simulation
-
-![Vidéo-sans-titre-‐-Réalisée-avec-Clipchamp-_1_](https://user-images.githubusercontent.com/121829319/236319178-99a58436-155b-48f5-ab51-08c142e8eccd.gif)
-
 
 ## ex : Mechanical gear designing for 3D printing
 
 ![gear](https://user-images.githubusercontent.com/121829319/235288010-0bf24eaf-58e0-471e-adb3-8b9ebbb777d6.JPG)
-
-
 
 
 ## ex : Normals viewing on F15 digital twin ready for numerical mechanical simulation
