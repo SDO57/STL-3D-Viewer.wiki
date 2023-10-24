@@ -23,9 +23,7 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 
 ![gear](https://user-images.githubusercontent.com/121829319/235288010-0bf24eaf-58e0-471e-adb3-8b9ebbb777d6.JPG)
 
-## ex : more : dragon (STL model for 3D printing)
 
-![image](https://user-images.githubusercontent.com/121829319/236321119-5aa289dd-2303-4b27-8795-7522e71da2da.png)
 
 
 ## ex : Normals viewing on F15 digital twin ready for numerical mechanical simulation
@@ -35,6 +33,10 @@ there are many uses cases for 3D viewing : VR, immersive communication, visualiz
 ## ex : Mechanical gear designing for 3D printing
 
 ![gear](https://user-images.githubusercontent.com/121829319/235288010-0bf24eaf-58e0-471e-adb3-8b9ebbb777d6.JPG)
+
+## ex : more : dragon (STL model for 3D printing)
+
+![image](https://user-images.githubusercontent.com/121829319/236321119-5aa289dd-2303-4b27-8795-7522e71da2da.png)
 
 
 ## ex : earth different Eon's  simulation
